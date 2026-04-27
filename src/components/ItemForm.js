@@ -7,8 +7,7 @@ const initialState = {
   price: "",
   category: "",
   quantity: "",
-  // 👇 ADD YOUR NEW FIELD HERE too
-  // status: "",
+  status: "",
 };
 
 function ItemForm({ editingItem, onSubmit, onCancel }) {
@@ -126,15 +125,13 @@ function ItemForm({ editingItem, onSubmit, onCancel }) {
         </div>
 
         {/* 👇 ADD YOUR NEW FIELD INPUT HERE */}
-        {/* Example:
         <div className="form-group">
-          <label>Status</label>
-          <select name="status" value={formData.status} onChange={handleChange}>
-            <option value="available">Available</option>
-            <option value="out of stock">Out of Stock</option>
-          </select>
-        </div>
-        */}
+  <label>Status</label>
+  <select name="status" value={formData.status} onChange={handleChange}>
+    <option value="available">Available</option>
+    <option value="out of stock">Out of Stock</option>
+  </select>
+</div>
 
         <div className="form-buttons">
           <button type="submit" className="btn btn-success">
